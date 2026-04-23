@@ -1,0 +1,4 @@
+Check,Severity,Result
+Firewall,LOW,Firewall is enabled
+Admin Users,MEDIUM,3 administrator accounts found
+Services,MEDIUM,Large number of running services detected

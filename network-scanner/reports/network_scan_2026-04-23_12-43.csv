@@ -1,0 +1,7 @@
+ip,port,service,service_risk,host_profile,host_risk,explanation
+192.168.56.102,21,FTP,HIGH,Likely Linux/Web server,MEDIUM,Insecure file transfer protocol; credentials may be exposed in plaintext.
+192.168.56.102,22,SSH,LOW,Likely Linux/Web server,MEDIUM,Secure remote access service; normal but should still be monitored.
+192.168.56.102,80,HTTP,LOW,Likely Linux/Web server,MEDIUM,Web service over plaintext; may be normal but content is unencrypted.
+192.168.56.20,21,FTP,HIGH,Likely Linux/Web server,MEDIUM,Insecure file transfer protocol; credentials may be exposed in plaintext.
+192.168.56.20,22,SSH,LOW,Likely Linux/Web server,MEDIUM,Secure remote access service; normal but should still be monitored.
+192.168.56.20,80,HTTP,LOW,Likely Linux/Web server,MEDIUM,Web service over plaintext; may be normal but content is unencrypted.

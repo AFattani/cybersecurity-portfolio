@@ -1,0 +1,2 @@
+time_created,severity,event_id,computer,user,source_ip,workstation,logon_type,description
+2026-04-20 19:27:38,HIGH,4104,FattaniLab,unknown,unknown,unknown,unknown,PowerShell script block logged

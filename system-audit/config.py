@@ -1,0 +1,5 @@
+# config.py
+
+CHECK_FIREWALL = True
+CHECK_ADMIN_USERS = True
+CHECK_RUNNING_SERVICES = True

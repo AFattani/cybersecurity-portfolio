@@ -1,0 +1,98 @@
+{
+    "generated_at": "2026-04-23 12:43:02",
+    "network_range": "192.168.56.0/24",
+    "summary": {
+        "hosts_discovered": 2,
+        "total_open_ports": 6,
+        "high_risk_services": 2,
+        "suspicious_hosts": 2
+    },
+    "hosts": [
+        {
+            "ip": "192.168.56.102",
+            "open_ports": [
+                21,
+                22,
+                80
+            ],
+            "profile": "Likely Linux/Web server",
+            "risk_level": "MEDIUM",
+            "services": [
+                {
+                    "port": 21,
+                    "service": "FTP",
+                    "risk_level": "HIGH",
+                    "explanation": "Insecure file transfer protocol; credentials may be exposed in plaintext."
+                },
+                {
+                    "port": 22,
+                    "service": "SSH",
+                    "risk_level": "LOW",
+                    "explanation": "Secure remote access service; normal but should still be monitored."
+                },
+                {
+                    "port": 80,
+                    "service": "HTTP",
+                    "risk_level": "LOW",
+                    "explanation": "Web service over plaintext; may be normal but content is unencrypted."
+                }
+            ],
+            "suspicious": {
+                "ip": "192.168.56.102",
+                "reasons": [
+                    "FTP exposed"
+                ]
+            }
+        },
+        {
+            "ip": "192.168.56.20",
+            "open_ports": [
+                21,
+                22,
+                80
+            ],
+            "profile": "Likely Linux/Web server",
+            "risk_level": "MEDIUM",
+            "services": [
+                {
+                    "port": 21,
+                    "service": "FTP",
+                    "risk_level": "HIGH",
+                    "explanation": "Insecure file transfer protocol; credentials may be exposed in plaintext."
+                },
+                {
+                    "port": 22,
+                    "service": "SSH",
+                    "risk_level": "LOW",
+                    "explanation": "Secure remote access service; normal but should still be monitored."
+                },
+                {
+                    "port": 80,
+                    "service": "HTTP",
+                    "risk_level": "LOW",
+                    "explanation": "Web service over plaintext; may be normal but content is unencrypted."
+                }
+            ],
+            "suspicious": {
+                "ip": "192.168.56.20",
+                "reasons": [
+                    "FTP exposed"
+                ]
+            }
+        }
+    ],
+    "suspicious_hosts": [
+        {
+            "ip": "192.168.56.102",
+            "reasons": [
+                "FTP exposed"
+            ]
+        },
+        {
+            "ip": "192.168.56.20",
+            "reasons": [
+                "FTP exposed"
+            ]
+        }
+    ]
+}

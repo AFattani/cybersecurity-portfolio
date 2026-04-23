@@ -1,0 +1,13 @@
+{
+    "generated_at": "2026-04-23 10:52:18",
+    "summary": {
+        "total_matching_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "low_severity": 0,
+        "burst_detections": 0
+    },
+    "events": [],
+    "burst_findings": [],
+    "anomalies": []
+}
